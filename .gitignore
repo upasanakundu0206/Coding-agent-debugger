@@ -1,0 +1,11 @@
+.env
+config.json
+dashboard_data.json
+report.json
+__pycache__/
+*.log
+.env
+report.json
+dashboard_data.json
+__pycache__/
+*.pyc
